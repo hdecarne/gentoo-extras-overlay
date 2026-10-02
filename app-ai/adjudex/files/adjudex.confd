@@ -1,0 +1,2 @@
+# command_user="adjudex:mcp"
+# command_args="--config /etc/adjudex/adjudex.toml"

@@ -1,0 +1,2 @@
+# command_user="pim-mcp:mcp"
+# command_args="--config /etc/pim-mcp/pim-mcp.toml"

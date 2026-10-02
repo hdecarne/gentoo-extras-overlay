@@ -1,0 +1,16 @@
+# config file for /etc/init.d/webtop
+
+# name of the settings environment file
+#CONTAINER_ENV="/etc/webtop/settings.env"
+
+# container image
+#CONTAINER_IMAGE="lscr.io/linuxserver/webtop:latest"
+
+# config path
+#CONTAINER_VOLUME_CONFIG="/var/lib/webtop/config"
+
+# container healthcheck
+#CONTAINER_HEALTHCHECK="wget --quiet --tries=1 --spider http://localhost:3000"
+
+# additional podman run arguments
+#PODMAN_ARGS="--memory 512m"

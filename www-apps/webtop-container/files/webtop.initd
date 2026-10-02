@@ -1,0 +1,56 @@
+#!/sbin/openrc-run
+# Copyright 1999-2026 Gentoo Foundation
+# Distributed under the terms of the GNU General Public License v2
+
+description="Webtop - Browser based Linux Desktop"
+
+RUN_PATH="/run/${RC_SVCNAME}"
+pidfile="${RUN_PATH}/${RC_SVCNAME}.pid"
+
+container_name="${RC_SVCNAME}"
+container_env="${CONTAINER_ENV:-/etc/webtop/settings.env}"
+container_volume_config="${CONTAINER_VOLUME_CONFIG:-/var/lib/webtop/config}"
+container_image="${CONTAINER_IMAGE:-lscr.io/linuxserver/webtop:latest}"
+container_healthcheck="${CONTAINER_HEALTHCHECK:-wget --quiet --tries=1 --spider http://localhost:3000}"
+
+podman_command="/usr/bin/podman"
+podman_args="${PODMAN_ARGS:---memory 512m}"
+
+depend() {
+	use net
+	after caddy
+}
+
+start() {
+	ebegin "Starting Webtop container [${container_name}]"
+	"${podman_command}" run \
+		--replace \
+		--name "${container_name}" \
+		--detach \
+		--health-cmd "${container_healthcheck}" \
+		--env-file "${container_env}" \
+		--volume "${container_volume_config}:/config:Z" \
+		${podman_args} \
+		"${container_image}" >/dev/null
+
+	local retval=$?
+
+	if [ $retval -eq 0 ]; then
+		"${podman_command}" wait --condition=running "${container_name}" >/dev/null
+		retval=$?
+	fi
+
+	eend $retval
+}
+
+stop() {
+	ebegin "Stopping Webtop container [${container_name}]"
+	"${podman_command}" stop --time 60 "${container_name}" >/dev/null
+	eend $?
+}
+
+status() {
+	ebegin "Checking Webtop container status [${container_name}]"
+	"${podman_command}" healthcheck run "${container_name}" >/dev/null
+	eend $?
+}

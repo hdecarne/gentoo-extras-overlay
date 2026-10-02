@@ -1,0 +1,2 @@
+# command_user="mnemosyne:mcp"
+# command_args="--config /etc/mnemosyne/mnemosyne.toml"

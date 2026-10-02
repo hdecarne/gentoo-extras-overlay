@@ -16,6 +16,7 @@ IUSE="headless-chrome"
 
 RDEPEND="acct-group/hermesagent
 	acct-user/hermesagent
+	<net-libs/nodejs-25.0.0[npm]
 	dev-python/uv
 	media-video/ffmpeg
 	sys-apps/ripgrep
