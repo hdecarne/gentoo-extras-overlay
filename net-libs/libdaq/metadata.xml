@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE pkgmetadata SYSTEM "http://www.gentoo.org/dtd/metadata.dtd">
 <pkgmetadata>
+	<upstream>
+		<remote-id type="github">snort3/libdaq</remote-id>
+	</upstream>
 	<maintainer type="person">
-		<email>hdecarne@gmail.com</email>
+		<email>hdecarne@users.noreply.github.com</email>
 		<name>Holger</name>
 	</maintainer>
 	<maintainer type="project">
