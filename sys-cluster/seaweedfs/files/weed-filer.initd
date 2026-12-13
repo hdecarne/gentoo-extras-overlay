@@ -7,17 +7,43 @@ pidfile=${pidfile:-"/run/${RC_SVCNAME}.pid"}
 command="/usr/bin/weed"
 command_user="${command_user:-"seaweedfs:seaweedfs"}"
 command_args="${command_args:-"filer -localSocket=/run/seaweedfs/${RC_SVCNAME}.sock"}"
-command_background="true"
 logfile="${logfile:-"/var/log/seaweedfs/${RC_SVCNAME}.log"}"
-start_stop_daemon_args="--user ${command_user%:*} --group ${command_user#*:} --stdout ${logfile} --stderr ${logfile}"
+output_log="${logfile}"
+error_log="${logfile}"
 
 : "${supervisor:=supervise-daemon}"
 : "${respawn_delay:=5}"
 : "${respawn_max:=10}"
 : "${respawn_period:=60}"
 
+get_s3_socket() {
+	case "${command_args}" in
+        *-s3.localSocket=*)
+			local path="${command_args#*-s3.localSocket=}"
+			path="${path%% *}"
+			path="${path%\"}"
+			path="${path#\"}"
+			echo "$path"
+			;;
+	esac
+}
+
 start_pre() {
 	checkpath -d -o ${command_user%:*} -q /run/seaweedfs
+
+	local socket_path
+	socket_path="$(get_s3_socket)"
+	if [ -n "${socket_path}" ]; then
+		rm -f "${socket_path}"
+	fi
+}
+
+start_post() {
+	local socket_path
+	socket_path="$(get_s3_socket)"
+	if [ -n "${socket_path}" ]; then
+		ewaitfile "${STARTUP_TIMEOUT:-30}" "${socket_path}"
+	fi
 }
 
 depend() {

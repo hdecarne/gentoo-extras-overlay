@@ -1,11 +1,35 @@
 #!/sbin/openrc-run
 
+description="Grafana Tempo distributed tracing backend"
+
 configfile="${TEMPO_CONF:-/etc/tempo/tempo-local-config.yaml}"
 
-command=/usr/bin/tempo
+command="/usr/bin/tempo"
 command_args="-config.file=${configfile} ${TEMPO_OPTS}"
-command_background=yes
-command_user=tempo:grafana
-make_pidfile=yes
-pidfile=/var/run/tempo.pid
-start_stop_daemon_args="--chdir /var/lib/tempo --stdout /var/log/${SVCNAME}/${SVCNAME}.log --stderr /var/log/${SVCNAME}/${SVCNAME}.log"
+command_user="tempo:grafana"
+directory="/var/lib/tempo"
+pidfile="/run/tempo.pid"
+
+supervisor="supervise-daemon"
+respawn_delay="5"
+respawn_max="10"
+respawn_period="60"
+
+output_log="/var/log/tempo/tempo.log"
+error_log="/var/log/tempo/tempo.log"
+
+depend() {
+    need net
+    after localmount
+    use logger
+}
+
+start_pre() {
+    checkpath --directory --owner ${command_user} --mode 0755 \
+        /var/lib/tempo /var/log/tempo
+    checkpath --directory --owner ${command_user} --mode 0700 \
+        /var/lib/tempo/work \
+        /var/lib/tempo/wal \
+        /var/lib/tempo/generator/wal \
+        /var/lib/tempo/live-store/traces
+}

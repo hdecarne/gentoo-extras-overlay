@@ -1,6 +1,6 @@
 # Instance configuration for Hermes Agent Gateway
 
-# Hermes profile (default = ~/.hermes/)
+# Hermes profile
 #HERMES_PROFILE="default"
 
 # Hermes home directory
@@ -10,11 +10,11 @@
 #HERMES_USER="hermesagent"
 #HERMES_GROUP="hermesagent"
 
-# Additional hermes gateway arguments (e.g. --verbose)
-#HERMES_ARGS=""
+# Additional hermes gateway arguments
+#HERMES_ARGS="run --external-supervisor"
 
 # Path to hermes binary
-#HERMES_BIN="/usr/local/bin/hermes"
+#HERMES_BIN="/var/lib/hermesagent/.hermes/hermes-agent/.hermes/bin/hermes"
 
 # PID file
 #pidfile="/var/lib/hermesagent/gateway.pid"
