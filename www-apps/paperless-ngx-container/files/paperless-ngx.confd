@@ -10,7 +10,7 @@
 #CONTAINER_VOLUME_DATA="/var/lib/paperless/media"
 
 # container image
-#CONTAINER_IMAGE="docker.io/paperlessngx/paperless-ngx"
+#CONTAINER_IMAGE="ghcr.io/paperless-ngx/paperless-ngx:latest"
 
 # container healthcheck
 #CONTAINER_HEALTHCHECK="curl -fsSo - http://localhost:8000"

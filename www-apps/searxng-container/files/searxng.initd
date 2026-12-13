@@ -16,6 +16,9 @@ container_healthcheck="${CONTAINER_HEALTHCHECK:-wget --quiet --tries=1 --spider 
 podman_command="/usr/bin/podman"
 podman_args="${PODMAN_ARGS:---memory 512m}"
 
+extra_commands="pull"
+description_pull="Pulls container image ${container_image}"
+
 depend() {
 	use net
 	after caddy
@@ -56,4 +59,10 @@ status() {
 	ebegin "Checking SearXNG container status [${container_name}]"
 	"${podman_command}" healthcheck run "${container_name}" >/dev/null
 	eend $?
+}
+
+pull() {
+    ebegin "Pulling SearXNG container image ${container_image}"
+        "${podman_command}" pull "${container_image}"
+    eend $?
 }

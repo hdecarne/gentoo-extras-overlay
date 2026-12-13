@@ -13,11 +13,14 @@ container_volume_consume="${CONTAINER_VOLUME:-/var/lib/paperless/consume}"
 container_volume_data="${CONTAINER_VOLUME:-/var/lib/paperless/data}"
 container_volume_export="${CONTAINER_VOLUME:-/var/lib/paperless/export}"
 container_volume_media="${CONTAINER_VOLUME:-/var/lib/paperless/media}"
-container_image="${CONTAINER_IMAGE:-docker.io/paperlessngx/paperless-ngx}"
+container_image="${CONTAINER_IMAGE:-ghcr.io/paperless-ngx/paperless-ngx:latest}"
 container_healthcheck="${CONTAINER_HEALTHCHECK:-curl -fsSo - http://localhost:8000}"
 
 podman_command="/usr/bin/podman"
 podman_args="${PODMAN_ARGS:---memory 2g}"
+
+extra_commands="pull"
+description_pull="Pulls container image ${container_image}"
 
 depend() {
 	use net mysql postgresql
@@ -57,5 +60,11 @@ stop() {
 status() {
     ebegin "Checking Paperless-ngx container status [${container_name}]"
 	"${podman_command}" healthcheck run "${container_name}" >/dev/null
+    eend $?
+}
+
+pull() {
+    ebegin "Pulling Paperless-ngx container image ${container_image}"
+	"${podman_command}" pull "${container_image}"
     eend $?
 }

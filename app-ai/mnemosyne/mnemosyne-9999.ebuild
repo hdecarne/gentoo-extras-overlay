@@ -29,7 +29,7 @@ DEPEND="acct-group/mcp
 	acct-user/${PN}"
 	RDEPEND="${DEPEND}"
 
-BDEPEND=">=dev-lang/go-1.26.5"
+BDEPEND=">=dev-lang/go-1.27.0"
 
 src_compile() {
 	unset LDFLAGS

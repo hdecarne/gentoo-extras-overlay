@@ -45,6 +45,8 @@ The following ebuilds are are in use by myself and therefore are actively mainta
 
 * net-nds/authelia: New ebuild for Authelia Single Sign-On Multi-Factor portal for web apps (https://www.authelia.com/).
 
+* sys-apps/pnpm-bin: New ebuild for pnpm package manager (https://github.com/pnpm/pnpm/).
+
 * sys-cluster/seaweedfs: New ebuild for SeaweedFS fast distributed storage system (https://github.com/seaweedfs/seaweedfs).
 
 * www-apps/grafana: New ebuild for Grafana dashboard web app (https://grafana.com).
@@ -54,6 +56,10 @@ The following ebuilds are are in use by myself and therefore are actively mainta
 * www-apps/paperless-ngx-container: New ebuild for running Paperless-ngx (https://docs.paperless-ngx.com/) container via podman.
 
 * www-apps/searxng-container: New ebuild for running SearXNG (https://github.com/searxng/searxng) container via podman.
+
+* www-apps/silverbullet: New ebuild for SilverBullet platform (https://github.com/silverbulletmd/silverbullet).
+
+* www-client/chrome-headless-shell-bin: New ebuild for Chrome Headless Shell (https://developer.chrome.com/docs/automation-and-testing/headless-chrome-shell).
 
 ### List of inactive ebuilds
 The following ebuilds are no longer used by myself, will receive no updates and will be removed at some point in time.

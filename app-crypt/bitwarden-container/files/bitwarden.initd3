@@ -16,6 +16,9 @@ container_healthcheck="${CONTAINER_HEALTHCHECK:-curl -fsSo - http://localhost:80
 podman_command="/usr/bin/podman"
 podman_args="${PODMAN_ARGS:---memory 2g}"
 
+extra_commands="pull"
+description_pull="Pulls container image ${container_image}"
+
 depend() {
 	use net mysql postgresql ntpd
 }
@@ -51,5 +54,11 @@ stop() {
 status() {
     ebegin "Checking Bitwarden container status [${container_name}]"
 	"${podman_command}" healthcheck run "${container_name}" >/dev/null
+    eend $?
+}
+
+pull() {
+    ebegin "Pulling Bitwarden container image ${container_image}"
+	"${podman_command}" pull "${container_image}"
     eend $?
 }
