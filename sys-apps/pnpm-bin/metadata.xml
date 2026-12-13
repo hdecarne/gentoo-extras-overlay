@@ -2,8 +2,8 @@
 <!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
 <pkgmetadata>
 	<maintainer type="person">
-		<email>holger@carne.de</email>
-		<name>Holger de Carne</name>
+		<email>hdecarne@gmail</email>
+		<name>Holger</name>
 	</maintainer>
 	<upstream>
 		<remote-id type="github">pnpm/pnpm</remote-id>
