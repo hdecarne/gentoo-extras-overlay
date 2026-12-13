@@ -1,0 +1,21 @@
+#!/sbin/openrc-run
+# Copyright 1999-2026 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+description="SilverBullet - The malleable knowledge base for you and your team"
+pidfile=${pidfile:-"/run/${RC_SVCNAME}.pid"}
+command="/usr/bin/silverbullet"
+command_user="${command_user:-"silverbullet:silverbullet"}"
+command_args="${command_args:-"--hostname 127.0.0.1 --port 3000 /var/lib/silverbullet/data"}"
+command_background="true"
+logfile="${logfile:-"/var/log/silverbullet/${RC_SVCNAME}.log"}"
+start_stop_daemon_args="--chdir /var/lib/silverbullet --user ${command_user%:*} --group ${command_user#*:} --umask 0027 --stdout ${logfile} --stderr ${logfile}"
+
+: "${supervisor:=supervise-daemon}"
+: "${respawn_delay:=5}"
+: "${respawn_max:=10}"
+: "${respawn_period:=60}"
+
+depend() {
+	need net
+}

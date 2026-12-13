@@ -1,0 +1,4 @@
+# command_user="silverbullet:silverbullet"
+# logfile="/var/log/silverbullet/silverbullet.log"
+#
+# command_args="--hostname 127.0.0.1 --port 3000 /var/lib/silverbullet/data"
