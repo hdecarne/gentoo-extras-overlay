@@ -1,0 +1,7 @@
+DEFINED_PHASES=-
+DESCRIPTION=Virtual package for the pnpm package manager
+EAPI=8
+KEYWORDS=~amd64
+RDEPEND=|| ( >=sys-apps/pnpm-12 >=sys-apps/pnpm-bin-12 )
+SLOT=0
+_md5_=c16b6b4684c3da7150342c56dd681584

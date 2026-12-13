@@ -1,0 +1,20 @@
+#!/sbin/openrc-run
+# Copyright 1999-2026 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+description="Totem MCP server"
+pidfile=${pidfile:-"/run/${RC_SVCNAME}.pid"}
+command="/usr/bin/totem"
+command_user="${command_user:-"totem:mcp"}"
+command_args="${command_args:-"--config /etc/totem/totem.toml"}"
+command_background="true"
+start_stop_daemon_args="--user ${command_user%:*} --group ${command_user#*:}"
+
+: "${supervisor:=supervise-daemon}"
+: "${respawn_delay:=5}"
+: "${respawn_max:=10}"
+: "${respawn_period:=60}"
+
+depend() {
+	need net
+}

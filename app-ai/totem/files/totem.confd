@@ -1,0 +1,2 @@
+# command_user="totem:mcp"
+# command_args="--config /etc/totem/totem.toml"

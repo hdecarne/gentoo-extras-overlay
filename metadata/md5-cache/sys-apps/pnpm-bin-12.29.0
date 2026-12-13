@@ -1,0 +1,13 @@
+DEFINED_PHASES=install prepare
+DESCRIPTION=Fast, disk space efficient package manager (standalone binary)
+EAPI=8
+HOMEPAGE=https://pnpm.io
+INHERIT=wrapper
+KEYWORDS=~amd64
+LICENSE=MIT Apache-2.0 ISC BSD-2 BSD
+RDEPEND=!sys-apps/pnpm >=net-libs/nodejs-18:*
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-linux-x64.tar.gz -> pnpm-bin-12.29.0.tar.gz
+_eclasses_=wrapper	ebaa3beeb43f7e533872b6c37168c7ad
+_md5_=9a96c94b617a72d7fb7af6930805a6b5
