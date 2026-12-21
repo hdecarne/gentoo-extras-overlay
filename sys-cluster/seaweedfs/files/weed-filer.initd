@@ -3,7 +3,6 @@
 # Distributed under the terms of the GNU General Public License v2
 
 description="SeaweedFS filer service"
-pidfile=${pidfile:-"/run/${RC_SVCNAME}.pid"}
 command="/usr/bin/weed"
 command_user="${command_user:-"seaweedfs:seaweedfs"}"
 command_args="${command_args:-"filer -localSocket=/run/seaweedfs/${RC_SVCNAME}.sock"}"
@@ -42,7 +41,7 @@ start_post() {
 	local socket_path
 	socket_path="$(get_s3_socket)"
 	if [ -n "${socket_path}" ]; then
-		ewaitfile "${STARTUP_TIMEOUT:-30}" "${socket_path}"
+		ewaitfile "${STARTUP_TIMEOUT:-60}" "${socket_path}"
 	fi
 }
 

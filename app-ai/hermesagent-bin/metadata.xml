@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "http://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>hdecarne@users.noreply.github.com</email>
+		<name>Holger</name>
+	</maintainer>
+	<maintainer type="project">
+		<email>proxy-maint@gentoo.org</email>
+		<name>Proxy Maintainers</name>
+	</maintainer>
+	<use>
+		<flag name="cua">Install CUA related dependencies</flag>
+		<flag name="headless-chrome">Install headless Chrome related dependencies</flag>
+		<flag name="tools">Install the Agent's preferred tools</flag>
+	</use>
+</pkgmetadata>

@@ -3,7 +3,7 @@
 
 EAPI=8
 
-DESCRIPTION="Installs init scripts and dependencies to run an externally installed Hermes Agent"
+DESCRIPTION="Init scripts and dependencies for an externally installed Hermes Agent"
 HOMEPAGE="https://hermes-agent.nousresearch.com/"
 #SRC_URI=""
 

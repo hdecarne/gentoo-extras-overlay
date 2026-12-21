@@ -15,5 +15,6 @@
 	<use>
 		<flag name="savedconfig">Build only configured plugins</flag>
 		<flag name="systemd">Install systemd service file</flag>
+		<flag name="telegraf_cap_net_admin">Set cap_net_admin+eip on binary</flag>
 	</use>
 </pkgmetadata>

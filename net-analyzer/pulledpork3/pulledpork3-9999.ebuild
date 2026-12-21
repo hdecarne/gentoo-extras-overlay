@@ -3,12 +3,11 @@
 
 EAPI=8
 
-PYTHON_COMPAT=( python3_{11..13} )
+PYTHON_COMPAT=( python3_{11..15} )
 
+inherit python-r1
 if [[ ${PV} == *9999 ]]; then
-	inherit git-r3 python-r1
-else
-	inherit python-r1
+inherit git-r3
 fi
 
 DESCRIPTION="Pulled Pork for Snort3 rule management"
@@ -23,12 +22,10 @@ else
 fi
 
 LICENSE="GPL-2"
-
 SLOT="0"
+KEYWORDS=""
 
-KEYWORDS="~amd64"
-
-IUSE=""
+#IUSE=""
 
 REQUIRED_USE="${PYTHON_REQUIRED_USE}"
 
@@ -42,6 +39,6 @@ src_install() {
 	insinto /etc/snort
 	doins etc/pulledpork.conf
 	keepdir /var/lib/snort/pulledpork
-	cp -vpPR pulledpork.py ${D}/var/lib/snort/pulledpork
-	cp -vpPR lib ${D}/var/lib/snort/pulledpork/
+	cp -vpPR pulledpork.py "${D}/var/lib/snort/pulledpork"
+	cp -vpPR lib "${D}/var/lib/snort/pulledpork/"
 }

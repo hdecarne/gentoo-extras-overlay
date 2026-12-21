@@ -5,7 +5,7 @@ EAPI=8
 
 inherit go-module
 
-DESCRIPTION="Grafana Tempo is a high volume, minimal dependency distributed tracing backend."
+DESCRIPTION="Grafana Tempo is a high volume, minimal dependency distributed tracing backend"
 HOMEPAGE="https://grafana.com/oss/tempo/"
 SRC_URI="https://github.com/grafana/tempo/archive/v${PV}.tar.gz -> ${P}.tar.gz"
 

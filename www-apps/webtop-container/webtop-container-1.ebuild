@@ -3,12 +3,13 @@
 
 EAPI=8
 
+APP_PN="${PN%%-*}"
+
 DESCRIPTION="Installs init scripts to run Webtop via podman"
 HOMEPAGE="https://github.com/linuxserver/docker-webtop"
-SRC_URI=""
+#SRC_URI=""
 
 S=${WORKDIR}
-APP_PN="${PN%%-*}"
 
 LICENSE="GPL-2"
 SLOT="0"

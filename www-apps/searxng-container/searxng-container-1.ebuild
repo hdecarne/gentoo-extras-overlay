@@ -5,7 +5,7 @@ EAPI=8
 
 DESCRIPTION="Installs init scripts to run SearXNG via podman"
 HOMEPAGE="https://docs.searxng.org/"
-SRC_URI=""
+#SRC_URI=""
 
 S=${WORKDIR}
 

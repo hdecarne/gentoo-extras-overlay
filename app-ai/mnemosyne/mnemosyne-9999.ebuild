@@ -3,10 +3,9 @@
 
 EAPI=8
 
+inherit go-module
 if [[ ${PV} == *9999 ]]; then
-	inherit go-module git-r3
-else
-	inherit go-module
+inherit git-r3
 fi
 
 DESCRIPTION="Mnemosyne MCP server - a peripheral memory system for AI agents"
@@ -21,14 +20,13 @@ fi
 
 LICENSE="Apache-2.0"
 SLOT="0"
-KEYWORDS="~amd64 ~arm64"
+KEYWORDS=""
 
 RESTRICT="strip network-sandbox"
 
 DEPEND="acct-group/mcp
 	acct-user/${PN}"
-	RDEPEND="${DEPEND}"
-
+RDEPEND="${DEPEND}"
 BDEPEND=">=dev-lang/go-1.27.0"
 
 src_compile() {

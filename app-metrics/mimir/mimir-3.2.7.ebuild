@@ -7,9 +7,9 @@ inherit go-module
 
 MY_PV=${PV/_rc/-rc.}
 
-DESCRIPTION="Prometheus long-term storage."
+DESCRIPTION="Prometheus long-term storage"
 HOMEPAGE="https://grafana.com/oss/mimir/"
-SRC_URI="https://github.com/grafana/mimir/archive/refs/tags/${PN}-${MY_PV}.tar.gz -> ${P}.tar.gz"
+SRC_URI="https://github.com/grafana/mimir/archive/refs/tags/${PN}-${MY_PV}.tar.gz"
 
 S=${WORKDIR}/${PN}-${PN}-${MY_PV}
 

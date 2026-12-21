@@ -10,4 +10,4 @@ RESTRICT=strip
 SLOT=0
 SRC_URI=https://github.com/pnpm/pnpm/releases/download/v12.29.0/pnpm-linux-x64.tar.gz -> pnpm-bin-12.29.0.tar.gz
 _eclasses_=wrapper	ebaa3beeb43f7e533872b6c37168c7ad
-_md5_=9a96c94b617a72d7fb7af6930805a6b5
+_md5_=553f8328fd4d4a9e78d16848c4f89e05

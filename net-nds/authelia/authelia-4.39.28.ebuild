@@ -6,15 +6,15 @@ EAPI=8
 inherit go-module
 
 DESCRIPTION="The Single Sign-On Multi-Factor portal for web apps"
-
 HOMEPAGE="https://www.authelia.com/"
-
 SRC_URI="https://github.com/authelia/authelia/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 
 LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="~amd64"
-IUSE="mysql postgres redis sqlite"
+
+IUSE="mysql postgres redis +sqlite"
+
 REQUIRED_USE="|| ( mysql postgres sqlite )"
 
 RESTRICT="strip network-sandbox"
@@ -25,9 +25,7 @@ RDEPEND="acct-group/authelia
 	postgres? ( dev-db/postgresql:* )
 	sqlite? ( dev-db/sqlite:3 )
 	redis? ( dev-db/redis )"
-
 DEPEND="${RDEPEND}"
-
 BDEPEND="net-libs/nodejs
 	virtual/pkgconfig"
 
@@ -38,7 +36,7 @@ src_prepare() {
 
 src_compile() {
 	npm_config_cache= \
-		ego run ${S}/cmd/authelia-scripts --log-level debug build
+		ego run "${S}/cmd/authelia-scripts" --log-level debug build
 }
 
 src_install() {

@@ -11,15 +11,11 @@ LUA_COMPAT=( luajit )
 inherit cmake flag-o-matic lua-single
 
 DESCRIPTION="SNORT(R) Intrusion Prevention System"
-
 HOMEPAGE="https://github.com/snort3/snort3"
-
 SRC_URI="https://github.com/snort3/snort3/archive/refs/tags/${PV}.tar.gz -> ${P}.tar.gz"
 
 LICENSE="GPL-2"
-
 SLOT="0"
-
 KEYWORDS="~amd64"
 
 IUSE="flatbuffers hyperscan iconv large-pcap lzma tcmalloc tirpc tsc unwind uuid"

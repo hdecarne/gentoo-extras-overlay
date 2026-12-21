@@ -3,7 +3,6 @@
 # Distributed under the terms of the GNU General Public License v2
 
 description="SeaweedFS worker"
-pidfile=${pidfile:-"/run/${RC_SVCNAME}.pid"}
 command="/usr/bin/weed"
 command_user="${command_user:-"seaweedfs:seaweedfs"}"
 command_args="${command_args:-"worker"}"

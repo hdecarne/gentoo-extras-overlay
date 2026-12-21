@@ -3,15 +3,15 @@
 
 EAPI=9
 
-DESCRIPTION="The malleable knowledge base for you and your team."
+DESCRIPTION="The malleable knowledge base for you and your team"
 HOMEPAGE="https://silverbullet.md/"
 SRC_URI="https://github.com/silverbulletmd/${PN}/archive/refs/tags/${PV}.tar.gz -> ${P}.tar.gz"
 
 LICENSE="MIT"
 # Dependent crate licenses
 LICENSE+="
-        Apache-2.0 BSD CC0-1.0 CDLA-Permissive-2.0 ISC MIT MPL-2.0
-        Unicode-3.0 ZLIB
+	Apache-2.0 BSD CC0-1.0 CDLA-Permissive-2.0 ISC MIT MPL-2.0
+	Unicode-3.0 ZLIB
 "
 SLOT="0"
 KEYWORDS="~amd64"
@@ -20,15 +20,13 @@ IUSE="headless-chrome"
 
 RESTRICT="network-sandbox"
 
-RDEPEND=""
+#RDEPEND=""
 DEPEND="acct-group/${PN}
 	acct-user/${PN}
-	headless-chrome? ( www-client/chrome-headless-shell-bin )
-	${RDEPEND}"
+	headless-chrome? ( www-client/chrome-headless-shell-bin )"
 BDEPEND="virtual/pkgconfig
 	net-libs/nodejs[npm]
 	dev-lang/rust"
-
 
 NPM_OPTS="--quiet --no-progress"
 

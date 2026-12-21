@@ -6,4 +6,4 @@ HOMEPAGE=https://github.com/linuxserver/docker-webtop
 KEYWORDS=~amd64
 LICENSE=GPL-2
 SLOT=0
-_md5_=575c5c61a74d54a3186d90622f92c32a
+_md5_=2efd9ce9a1d0069db33d1fa370a02430

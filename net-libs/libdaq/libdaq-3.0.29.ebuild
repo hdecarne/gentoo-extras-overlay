@@ -6,15 +6,11 @@ EAPI=8
 inherit autotools
 
 DESCRIPTION="LibDAQ: The Data AcQuisition Library"
-
 HOMEPAGE="https://github.com/snort3/libdaq"
-
 SRC_URI="https://github.com/snort3/libdaq/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 
 LICENSE="GPL-2"
-
 SLOT="0"
-
 KEYWORDS="~amd64"
 
 IUSE="+af-packet +bpf divert +dump fst netmap nfq +pcap savefile trace"

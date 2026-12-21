@@ -285,7 +285,7 @@ CRATES="
 	zmij@1.0.23
 "
 
-RUST_MIN_VER="1.88.0"
+RUST_MIN_VER="1.90.0"
 
 inherit cargo
 
@@ -301,7 +301,7 @@ LICENSE+="
 "
 
 SLOT="0"
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="~amd64"
 IUSE="+imap +smtp jmap gmail msgraph maildir mbox sieve pimdir vendored"
 
 # At least one backend must be enabled for a functional build

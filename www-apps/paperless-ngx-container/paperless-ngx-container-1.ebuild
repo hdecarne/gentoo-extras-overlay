@@ -3,11 +3,11 @@
 
 EAPI=8
 
-S=${WORKDIR}
-
 DESCRIPTION="Installs init scripts to run paperless-ngx via podman"
 HOMEPAGE="https://docs.paperless-ngx.com/"
-SRC_URI=""
+#SRC_URI=""
+
+S=${WORKDIR}
 
 LICENSE="GPL-2"
 SLOT="0"

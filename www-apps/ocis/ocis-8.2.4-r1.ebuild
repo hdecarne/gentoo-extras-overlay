@@ -5,18 +5,16 @@ EAPI=8
 
 inherit go-module
 
-DESCRIPTION="ownCloud Infinite Scale Stack"
-
-HOMEPAGE="https://doc.owncloud.com/ocis/next/"
-
 OCIS_PV="${PV/_rc/-rc.}"
 OCIS_P="${PN}-${OCIS_PV}"
 
+DESCRIPTION="ownCloud Infinite Scale Stack"
+HOMEPAGE="https://doc.owncloud.com/ocis/next/"
 SRC_URI="https://github.com/owncloud/ocis/archive/refs/tags/v${OCIS_PV}.tar.gz -> ${P}.tar.gz"
 
 S="${WORKDIR}/${OCIS_P}"
 
-LICENSE="Apache-2.0 BSD-2 BSD-3 MIT MPL-2.0 ISC"
+LICENSE="Apache-2.0 BSD-2 BSD MIT MPL-2.0 ISC"
 SLOT="0"
 KEYWORDS="~amd64"
 
@@ -26,9 +24,7 @@ RESTRICT="network-sandbox"
 
 RDEPEND="acct-group/http
 	acct-user/http"
-
 DEPEND="${RDEPEND}"
-
 BDEPEND="virtual/pkgconfig
 	net-libs/nodejs[npm]
 	virtual/pnpm"

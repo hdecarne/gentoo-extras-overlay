@@ -16,5 +16,11 @@
 		<flag name="imap">Enable IMAP backend</flag>
 		<flag name="maildir">Enable Maildir backend</flag>
 		<flag name="smtp">Enable SMTP backend</flag>
+		<flag name="gmail">Enable gmail backend</flag>
+		<flag name="jmap">Enable JMAP backend</flag>
+		<flag name="msgraph">Enable MSGRAPH backend</flag>
+		<flag name="pimdir">Enable pimdir backend</flag>
+		<flag name="sieve">Enable sieve support</flag>
+		<flag name="vendored">Use vendors libs instead of system ones</flag>
 	</use>
 </pkgmetadata>

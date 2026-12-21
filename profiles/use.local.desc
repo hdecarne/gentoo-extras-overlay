@@ -2,9 +2,18 @@
 # your descriptions to your package's metadata.xml ONLY.
 # * generated automatically using egencache *
 
+app-ai/hermesagent-bin:cua - Install CUA related dependencies
+app-ai/hermesagent-bin:headless-chrome - Install headless Chrome related dependencies
+app-ai/hermesagent-bin:tools - Install the Agent's preferred tools
+mail-client/himalaya:gmail - Enable gmail backend
 mail-client/himalaya:imap - Enable IMAP backend
+mail-client/himalaya:jmap - Enable JMAP backend
 mail-client/himalaya:maildir - Enable Maildir backend
+mail-client/himalaya:msgraph - Enable MSGRAPH backend
+mail-client/himalaya:pimdir - Enable pimdir backend
+mail-client/himalaya:sieve - Enable sieve support
 mail-client/himalaya:smtp - Enable SMTP backend
+mail-client/himalaya:vendored - Use vendors libs instead of system ones
 net-analyzer/snort3:flatbuffers - Use dev-libs/flatbuffers for serialization
 net-analyzer/snort3:hyperscan - Use dev-libs/hyperscan for regular expression matching
 net-analyzer/snort3:iconv - Enable support for the iconv character set conversion library
@@ -17,6 +26,7 @@ net-analyzer/snort3:unwind - Add support for call stack unwinding and function n
 net-analyzer/snort3:uuid - UUID support via sys-apps/util-linux
 net-analyzer/telegraf:savedconfig - Build only configured plugins
 net-analyzer/telegraf:systemd - Install systemd service file
+net-analyzer/telegraf:telegraf_cap_net_admin - Set cap_net_admin+eip on binary
 net-libs/libdaq:af-packet - Build the bundled AFPacket module
 net-libs/libdaq:bpf - Build the bundled BPF wrapper module
 net-libs/libdaq:divert - Build the bundled Divert module
@@ -32,4 +42,4 @@ net-nds/authelia:postgres - Enable PostgreSQL support
 net-nds/authelia:redis - Enable redis support
 net-nds/authelia:sqlite - Enable sqlite support
 sys-cluster/seaweedfs:fuse - Require sys-fs/fuse for mount support
-www-apps/grafana:systemd - Install systemd service file
+www-apps/silverbullet:headless-chrome - Pull in headless-chrome-shell for runtime support

@@ -8,4 +8,7 @@
 		<email>hdecarne@users.noreply.github.com</email>
 		<name>Holger</name>
 	</maintainer>
+	<use>
+		<flag name="headless-chrome">Pull in headless-chrome-shell for runtime support</flag>
+	</use>
 </pkgmetadata>
