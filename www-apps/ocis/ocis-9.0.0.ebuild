@@ -26,13 +26,9 @@ RDEPEND="acct-group/http
 	acct-user/http"
 DEPEND="${RDEPEND}"
 BDEPEND="virtual/pkgconfig
+	>=dev-lang/go-1.27.3
 	net-libs/nodejs[npm]
 	virtual/pnpm"
-
-src_prepare() {
-	eapply "${FILESDIR}/ocis-build-8.2.1.patch"
-	default
-}
 
 src_compile() {
 	unset npm_config_cache

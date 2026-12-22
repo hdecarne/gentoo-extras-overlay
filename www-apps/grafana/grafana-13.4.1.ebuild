@@ -27,6 +27,7 @@ DEPEND="acct-group/grafana
 	media-libs/fontconfig"
 RDEPEND="!www-apps/grafana-bin"
 BDEPEND="virtual/pkgconfig
+	>=dev-lang/go-1.27.5
 	<net-libs/nodejs-27.0.0[icu]
 	virtual/pnpm"
 

@@ -54,8 +54,8 @@ net-nds/authelia 4.39.28: The Single Sign-On Multi-Factor portal for web apps
 sys-apps/pnpm-bin 12.29.0: Fast, disk space efficient package manager (standalone binary)
 sys-cluster/seaweedfs 4.59: SeaweedFS is a fast distributed storage system
 virtual/pnpm 12: Virtual package for the pnpm package manager
-www-apps/grafana 13.4.0-r1: The tool for beautiful monitoring and metric analytics & dashboards
-www-apps/ocis 8.2.4-r1: ownCloud Infinite Scale Stack
+www-apps/grafana 13.4.1: The tool for beautiful monitoring and metric analytics & dashboards
+www-apps/ocis 9.0.0: ownCloud Infinite Scale Stack
 www-apps/paperless-ngx-container 1: Installs init scripts to run paperless-ngx via podman
 www-apps/searxng-container 1: Installs init scripts to run SearXNG via podman
 www-apps/silverbullet 3.0.1: The malleable knowledge base for you and your team
