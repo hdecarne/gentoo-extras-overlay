@@ -1,0 +1,15 @@
+DEFINED_PHASES=install setup
+DESCRIPTION=Azure Command-Line Interface (prebuilt, self-contained tarball)
+EAPI=8
+HOMEPAGE=https://github.com/Azure/azure-cli
+INHERIT=python-single-r1 shell-completion wrapper
+IUSE=+python_single_target_python3_14
+KEYWORDS=~amd64
+LICENSE=MIT BSD BSD-2 ISC Apache-2.0 MPL-2.0 PSF-2 LGPL-2.1
+RDEPEND=python_single_target_python3_14? ( dev-lang/python:3.14 )
+REQUIRED_USE=^^ ( python_single_target_python3_14 )
+RESTRICT=strip
+SLOT=0
+SRC_URI=https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-linux-x86_64.tar.gz
+_eclasses_=eapi9-pipestatus	d2c134036ac31c3085aebc9147f572bd	multiprocessing	45d0620f25c2f063ad6276ecd9ed9399	toolchain-funcs	58a918e3a42d0156f010dcfd43725be5	python-utils-r1	cbe123a11188819ffec431de2c5f2d5a	python-single-r1	47d8ac9be330c9366112b78fd4f8ce57	shell-completion	42587a281b8b546975e45fad82edcb50	wrapper	ebaa3beeb43f7e533872b6c37168c7ad
+_md5_=9da2dc9799e61609f16e6e4efd50d5e5

@@ -31,6 +31,7 @@ acct-user/silverbullet 0: silverbullet program user
 acct-user/tempo 0: tempo program user
 acct-user/totem 0: totem program user
 acct-user/webtop 0: webtop program user
+app-admin/azure-cli-bin 2.94.1: Azure Command-Line Interface (prebuilt, self-contained tarball)
 app-admin/loki 3.7.11: Like Prometheus, but for logs
 app-ai/adjudex 9999: adjudex MCP server - Virtual stock portfolio management for AI agents
 app-ai/hermesagent-bin 3: Init scripts and dependencies for an externally installed Hermes Agent

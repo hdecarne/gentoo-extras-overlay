@@ -19,6 +19,8 @@ __Please beware__: I am running and hence tested these ebuilds against ~amd64 or
 ### List of active ebuilds
 The following ebuilds are are in use by myself and therefore are actively maintained.
 
+* app-admin/azure-cli-bin: New ebuild for Azure CLI tool (https://github.com/Azure/azure-cli)
+
 * app-admin/loki: New ebuild for Loki log aggregator (https://grafana.com/loki).
 
 * app-ai/hermesagent-bin: New meta ebuild for init script and dependency installation for Hermes Agent (https://github.com/NousResearch/hermes-agent).
