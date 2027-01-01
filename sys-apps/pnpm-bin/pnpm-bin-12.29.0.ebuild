@@ -1,4 +1,4 @@
-# Copyright (c) 2026-2027 Holger de Carne
+# Copyright (c) 2026-2027 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
 EAPI=8
